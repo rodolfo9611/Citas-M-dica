@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>MedicalAppointments.Api</RootNamespace>
+    <UserSecretsId>medicalappointments-api-secrets</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MedicalAppointments.Core\MedicalAppointments.Core.csproj" />
+    <ProjectReference Include="..\MedicalAppointments.Persistence\MedicalAppointments.Persistence.csproj" />
+    <ProjectReference Include="..\MedicalAppointments.Infrastructure\MedicalAppointments.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
